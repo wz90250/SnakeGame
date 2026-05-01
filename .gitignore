@@ -1,0 +1,22 @@
+# Xcode
+*.xcworkspace
+xcuserdata/
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+build/
+*.xcodeproj/xcuserdata
+*.xcodeproj/project.xcworkspace
+
+# Swift Package Manager
+.build/
+Package.resolved
+
+# macOS
+.DS_Store
+
+# Generated
+screenshot*.png
+generate_project.py
